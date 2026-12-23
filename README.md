@@ -56,6 +56,11 @@ A longer-term vision for an open-source ecosystem that makes DAS data science mo
 
 A curated knowledge base of DAS papers, datasets, software, tutorials, and research resources.
 
+[**GeoSeis**](https://musawakiliml.github.io/geoseis/)
+
+An open-source Python toolkit for reproducible exploration, quality assessment, processing, event discovery
+and characterization of continuous seismic data, with particular emphasis on volcanic and geothermal environments.
+
 **Research Knowledge Base**  
 A living collection of notes, experiments, implementations, papers, and technical concepts from my PhD journey.
 
