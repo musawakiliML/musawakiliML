@@ -52,10 +52,8 @@ A high-performance data-loading layer for large DAS datasets, with a focus on ef
 **OpenDAS Toolkit**  
 A longer-term vision for an open-source ecosystem that makes DAS data science more accessible to researchers and ML practitioners. -->
 
-**Awesome DAS**  
+[**Awesome DAS**](https://musawakiliml.github.io/awesome-das/) 
 A curated knowledge base of DAS papers, datasets, software, tutorials, and research resources.
-
-[View](https://musawakiliml.github.io/awesome-das/)
 
 **Research Knowledge Base**  
 A living collection of notes, experiments, implementations, papers, and technical concepts from my PhD journey.
